@@ -1,0 +1,77 @@
+body{
+font-family: Arial, Helvetica, sans-serif;
+line-height:1.2;
+letter-spacing:0.5px;
+}
+
+h2{
+font-weight: bold;
+text-transform: uppercase;
+color: #333;
+}
+
+h1{
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+p{
+    text-align: center;
+}
+.card{
+
+border: 3px solid blue;
+padding: 20px;
+margin: 32px auto;
+border-radius: 10px;
+
+}
+
+.dados{
+border: 3px solid green;
+border-radius: 15px;
+margin: 32px auto;
+}
+
+.cursos{
+border: 3px solid gold;
+border-radius: 10px ;
+margin: 32px auto;
+
+}
+
+.final{
+border: 3px solid red;
+border-radius: 10px;
+margin: 32px auto;
+}
+
+
+.co{
+
+
+    display: flex;
+    justify-content: center;
+border: 3px solid rebeccapurple;
+border-radius: 10px;
+margin: 32px auto;
+justify-content: center;
+
+background: linear-gradient(90deg, #03fa6e, #6e03fa);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+
+
+
+}
+}
+.nome{
+    background-color: black ;
+    display: flex;
+    justify-content: center;
+border: 3px solid rebeccapurple;
+border-radius: 10px;
+margin: 32px auto;
+justify-content: center;
+}
